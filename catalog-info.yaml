@@ -1,0 +1,24 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+
+metadata:
+  name: wm-customer-management
+  title: WmCustomerManagement
+
+  description: >
+    Customer master data integration
+    between CRM and SAP using webMethods.
+
+  annotations:
+    github.com/project-slug: sreekanthd05/WmCustomerManagement
+
+  tags:
+    - webmethods
+    - crm
+    - sap
+    - customer
+
+spec:
+  type: service
+  lifecycle: production
+  owner: group:default/integration-team
